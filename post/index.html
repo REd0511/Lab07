@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TASK B1 (1 pt): Add Tailwind Play CDN in <head> -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <title>Send Message (POST)</title>
+  </head>
+
+  <body class="min-h-screen flex items-center justify-center bg-gray-100">
+    <!-- TASK B1 (3 pts): Create a card layout with:
+      - Title: Send Message (POST)
+      - Text input (id="msg", placeholder="Type a message...")
+      - Button (id="btnSend") text: "Send"
+      - Status text area (id="status")
+
+      - Output area (id="output") for showing JSON response
+      - Use at least 6 Tailwind utility classes
+    -->
+
+    <!-- Your UI here -->
+     <div class="bg-white p-6 rounded-lg shadow-md w-96 space-y-4">
+      <!-- Title -->
+      <h1 class="text-xl font-bold text-center">
+        Send Message (POST)
+      </h1>
+
+      <!-- Text Input -->
+      <input id="msg" type="text" placeholder="Type a message..." class="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-green-400">
+
+      <!-- Button -->
+      <button id="btnSend" class="w-full bg-green-500 text-white py-2 rounded hover:bg-green-600">
+        Send
+      </button>
+
+      <button
+  id="btnClear"
+  class="w-full bg-gray-400 text-white py-2 rounded hover:bg-gray-500"
+>
+  Clear
+</button>
+
+      <!-- Status text area -->
+      <p id="status" class="text-sm text-gray-600 text-center">
+      </p>
+
+      <!-- Output area -->
+      <pre id="output" class="bg-gray-100 p-2 rounded text-sm overflow-auto"></pre>
+
+     </div>
+
+
+    <!-- TASK B1 (1 pt): Link post/app.js (use defer) -->
+    <script src="./app.js" defer></script>
+
+
+  </body>
+</html>
